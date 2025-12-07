@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "안녕하세요",
+    "description": "이것은 첫 번째 포스트.",
+    "link": "https://example.com/post1",
+    "comments": [
+      "2025-12-08!",
+      "패킷분석 및 공격대응"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "두 번째",
+    "description": "두 번째 포스트.",
+    "link": "https://example.com/post2",
+    "comments": [
+      "2학기 기말고사"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "세 번째",
+    "description": "세 번째.",
+    "link": "https://example.com/post3",
+    "comments": [
+      "리눅스 활용 프로젝트"
+    ]
+  }
+]
